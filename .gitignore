@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# YOLO model weights (too large for GitHub)
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
